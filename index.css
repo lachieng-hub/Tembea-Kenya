@@ -1,0 +1,53 @@
+#nav ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    background-color: aqua;
+    padding: 1%;
+    text-transform: capitalize;
+}
+#nav a{
+    text-decoration: none;
+    color: red;
+}
+#home{
+    background-image: -o-linear-gradient(rgb(0, 0, 0),rgb(0, 0, 0),rgb(0, 0, 0)),url("https://images.pexels.com/photos/1302991/pexels-photo-1302991.jpeg");
+    height: 80vh;
+    background-size:contain;
+    background-repeat: no-repeat;
+    margin:10%;
+    color: red;
+    text-align: center;
+    font-family: sans-serif;
+}
+#home h1{
+    padding-top:10%;
+}
+#about{
+    display: flex;
+}
+.one{
+    width: 40vw;
+    padding:5%;
+    font-family:sans-serif;
+}
+
+.two img{
+    width: 40vw;
+    border-radius: -25% 0 25% 0;
+}
+#packages{
+    font-family: sans-serif;
+    text-align:center ;
+    display: flex;
+}
+#packages img{
+    width: 20vw;
+}
+#gallery img{
+    width: 20vw;
+    height: 50px;
+    padding: 5%;
+}
+
+
